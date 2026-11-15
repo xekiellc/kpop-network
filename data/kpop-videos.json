@@ -1,5 +1,160 @@
 {
-  "updatedAt": "2026-11-14T21:46:32.116Z",
+  "updatedAt": "2026-11-15T13:35:30.834Z",
   "bucket": "kpop",
-  "videos": []
+  "videos": [
+    {
+      "id": "jSz4I_m_cPQ",
+      "title": "SANTOS BRAVOS x &TEAM - “ORIGAMI” │ MV TEASER 1",
+      "url": "https://www.youtube.com/watch?v=jSz4I_m_cPQ",
+      "videoId": "jSz4I_m_cPQ",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/jSz4I_m_cPQ/mqdefault.jpg",
+      "publishedAt": "2026-11-14T02:00:02.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "-enhypen-i-want-you-official-mv",
+      "title": "#ENHYPEN (#엔하이픈) 'I Want You' Official MV",
+      "url": "https://www.youtube.com/shorts/tngDB-qo2A0",
+      "videoId": "",
+      "channelName": "BANGTANTV",
+      "thumbnail": "",
+      "publishedAt": "2026-11-13T15:00:28.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "dE_Ro8Sac2M",
+      "title": "ENHYPEN (엔하이픈) 'I Want You' Official MV",
+      "url": "https://www.youtube.com/watch?v=dE_Ro8Sac2M",
+      "videoId": "dE_Ro8Sac2M",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
+      "publishedAt": "2026-11-13T14:57:11.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "txt-angel-bite-official-teaser-1",
+      "title": "TXT (투모로우바이투게더) 'Angel Bite' Official Teaser 1",
+      "url": "https://www.youtube.com/shorts/WATVWYEOs84",
+      "videoId": "",
+      "channelName": "BANGTANTV",
+      "thumbnail": "",
+      "publishedAt": "2026-11-12T15:00:31.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "_pLJBPzp3Fg",
+      "title": "ENHYPEN (엔하이픈) 'I Want You' Official Teaser",
+      "url": "https://www.youtube.com/watch?v=_pLJBPzp3Fg",
+      "videoId": "_pLJBPzp3Fg",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/_pLJBPzp3Fg/mqdefault.jpg",
+      "publishedAt": "2026-11-12T13:00:03.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "rF640_v3ikE",
+      "title": "ENHYPEN (엔하이픈) 'THE SIN : PARALLEL WORLD' Concept Film (DAY&NIGHT Ver.) - 선우 (SUNOO)",
+      "url": "https://www.youtube.com/watch?v=rF640_v3ikE",
+      "videoId": "rF640_v3ikE",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/rF640_v3ikE/mqdefault.jpg",
+      "publishedAt": "2026-11-10T13:00:02.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "blackpink-10th-anniversary-meet-greet-",
+      "title": "BLACKPINK 10th Anniversary MEET & GREET 🖤💗",
+      "url": "https://www.youtube.com/shorts/uw4OYow_v7Y",
+      "videoId": "",
+      "channelName": "BLACKPINK",
+      "thumbnail": "",
+      "publishedAt": "2026-08-17T09:00:25.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "k--lCrP69hg",
+      "title": "BLACKPINK 10TH ANNIVERSARY",
+      "url": "https://www.youtube.com/watch?v=k--lCrP69hg",
+      "videoId": "k--lCrP69hg",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/k--lCrP69hg/mqdefault.jpg",
+      "publishedAt": "2026-08-08T02:59:56.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "w1ayRv8j5yk",
+      "title": "BLACKPINK - DEADLINE JACKET MAKING FILM",
+      "url": "https://www.youtube.com/watch?v=w1ayRv8j5yk",
+      "videoId": "w1ayRv8j5yk",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/w1ayRv8j5yk/mqdefault.jpg",
+      "publishedAt": "2026-03-13T10:00:03.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "0LLFprdOHqo",
+      "title": "BLACKPINK - 'GO' M/V Behind the Scenes",
+      "url": "https://www.youtube.com/watch?v=0LLFprdOHqo",
+      "videoId": "0LLFprdOHqo",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/0LLFprdOHqo/mqdefault.jpg",
+      "publishedAt": "2026-03-09T09:00:03.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "-go-with-lisa",
+      "title": "‘GO’ with LISA",
+      "url": "https://www.youtube.com/shorts/1EmQk31ImH0",
+      "videoId": "",
+      "channelName": "BLACKPINK",
+      "thumbnail": "",
+      "publishedAt": "2026-03-09T08:30:01.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "-go-with-ros-",
+      "title": "‘GO’ with ROSÉ",
+      "url": "https://www.youtube.com/shorts/7F-XXeRzNb8",
+      "videoId": "",
+      "channelName": "BLACKPINK",
+      "thumbnail": "",
+      "publishedAt": "2026-03-09T08:00:06.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "-go-with-jennie",
+      "title": "‘GO’ with JENNIE",
+      "url": "https://www.youtube.com/shorts/_lK8YkoOYUI",
+      "videoId": "",
+      "channelName": "BLACKPINK",
+      "thumbnail": "",
+      "publishedAt": "2026-03-05T08:30:01.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "-go-with-jisoo",
+      "title": "‘GO’ with JISOO",
+      "url": "https://www.youtube.com/shorts/v33fDKrzbhg",
+      "videoId": "",
+      "channelName": "BLACKPINK",
+      "thumbnail": "",
+      "publishedAt": "2026-03-05T08:01:02.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    }
+  ]
 }
