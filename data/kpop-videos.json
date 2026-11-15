@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-15T13:35:30.834Z",
+  "updatedAt": "2026-11-15T22:14:39.476Z",
   "bucket": "kpop",
   "videos": [
+    {
+      "id": "txt-angel-bite-official-teaser-2",
+      "title": "TXT (투모로우바이투게더) 'Angel Bite' Official Teaser 2",
+      "url": "https://www.youtube.com/shorts/nwO6vOohOQs",
+      "videoId": "",
+      "channelName": "BANGTANTV",
+      "thumbnail": "",
+      "publishedAt": "2026-11-15T15:00:05.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
     {
       "id": "jSz4I_m_cPQ",
       "title": "SANTOS BRAVOS x &TEAM - “ORIGAMI” │ MV TEASER 1",
@@ -43,28 +54,6 @@
       "channelName": "BANGTANTV",
       "thumbnail": "",
       "publishedAt": "2026-11-12T15:00:31.000Z",
-      "group": "bts",
-      "bucket": "bts"
-    },
-    {
-      "id": "_pLJBPzp3Fg",
-      "title": "ENHYPEN (엔하이픈) 'I Want You' Official Teaser",
-      "url": "https://www.youtube.com/watch?v=_pLJBPzp3Fg",
-      "videoId": "_pLJBPzp3Fg",
-      "channelName": "BANGTANTV",
-      "thumbnail": "https://img.youtube.com/vi/_pLJBPzp3Fg/mqdefault.jpg",
-      "publishedAt": "2026-11-12T13:00:03.000Z",
-      "group": "bts",
-      "bucket": "bts"
-    },
-    {
-      "id": "rF640_v3ikE",
-      "title": "ENHYPEN (엔하이픈) 'THE SIN : PARALLEL WORLD' Concept Film (DAY&NIGHT Ver.) - 선우 (SUNOO)",
-      "url": "https://www.youtube.com/watch?v=rF640_v3ikE",
-      "videoId": "rF640_v3ikE",
-      "channelName": "BANGTANTV",
-      "thumbnail": "https://img.youtube.com/vi/rF640_v3ikE/mqdefault.jpg",
-      "publishedAt": "2026-11-10T13:00:02.000Z",
       "group": "bts",
       "bucket": "bts"
     },
