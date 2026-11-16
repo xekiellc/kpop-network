@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-15T22:14:39.476Z",
+  "updatedAt": "2026-11-16T15:03:36.978Z",
   "bucket": "kpop",
   "videos": [
+    {
+      "id": "txt-angel-bite-official-mv",
+      "title": "TXT (투모로우바이투게더) ‘Angel Bite’ Official MV",
+      "url": "https://www.youtube.com/shorts/Cf3daiQ4lBU",
+      "videoId": "",
+      "channelName": "BANGTANTV",
+      "thumbnail": "",
+      "publishedAt": "2026-11-16T09:00:27.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
     {
       "id": "txt-angel-bite-official-teaser-2",
       "title": "TXT (투모로우바이투게더) 'Angel Bite' Official Teaser 2",
@@ -43,17 +54,6 @@
       "channelName": "BANGTANTV",
       "thumbnail": "https://img.youtube.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
       "publishedAt": "2026-11-13T14:57:11.000Z",
-      "group": "bts",
-      "bucket": "bts"
-    },
-    {
-      "id": "txt-angel-bite-official-teaser-1",
-      "title": "TXT (투모로우바이투게더) 'Angel Bite' Official Teaser 1",
-      "url": "https://www.youtube.com/shorts/WATVWYEOs84",
-      "videoId": "",
-      "channelName": "BANGTANTV",
-      "thumbnail": "",
-      "publishedAt": "2026-11-12T15:00:31.000Z",
       "group": "bts",
       "bucket": "bts"
     },
