@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-17T01:14:32.951Z",
+  "updatedAt": "2026-11-18T23:40:35.402Z",
   "bucket": "bts",
   "videos": [
+    {
+      "id": "the-wildcard-club-click-flick-official-mv-teaser-1-amalee-dokibird-ironmouse-rin",
+      "title": "The Wildcard Club 'Click Flick' Official MV Teaser 1 | AmaLee, Dokibird, ironmouse, Rin Penrose",
+      "url": "https://www.youtube.com/shorts/WjfQqZSQUOo",
+      "videoId": "",
+      "channelName": "BANGTANTV",
+      "thumbnail": "",
+      "publishedAt": "2026-11-18T05:00:27.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
     {
       "id": "txt-angel-bite-official-mv",
       "title": "TXT (투모로우바이투게더) ‘Angel Bite’ Official MV",
@@ -43,17 +54,6 @@
       "channelName": "BANGTANTV",
       "thumbnail": "",
       "publishedAt": "2026-11-13T15:00:28.000Z",
-      "group": "bts",
-      "bucket": "bts"
-    },
-    {
-      "id": "dE_Ro8Sac2M",
-      "title": "ENHYPEN (엔하이픈) 'I Want You' Official MV",
-      "url": "https://www.youtube.com/watch?v=dE_Ro8Sac2M",
-      "videoId": "dE_Ro8Sac2M",
-      "channelName": "BANGTANTV",
-      "thumbnail": "https://img.youtube.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
-      "publishedAt": "2026-11-13T14:57:11.000Z",
       "group": "bts",
       "bucket": "bts"
     }
