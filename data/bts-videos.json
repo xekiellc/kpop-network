@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-03T18:46:13.718Z",
+  "updatedAt": "2026-12-04T06:46:07.772Z",
   "bucket": "bts",
   "videos": [
+    {
+      "id": "fCdz1ffgzWw",
+      "title": "LE SSERAFIM (르세라핌) 'Made My Night (Holiday Remix)' Official Visualizer",
+      "url": "https://www.youtube.com/watch?v=fCdz1ffgzWw",
+      "videoId": "fCdz1ffgzWw",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/fCdz1ffgzWw/mqdefault.jpg",
+      "publishedAt": "2026-12-04T05:00:01.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
     {
       "id": "T_wGArLELD0",
       "title": "TXT (투모로우바이투게더) ‘Sweet Dreams’ Official MV",
@@ -65,17 +76,6 @@
       "channelName": "BANGTANTV",
       "thumbnail": "https://img.youtube.com/vi/l4BaIlZVoe4/mqdefault.jpg",
       "publishedAt": "2026-11-19T05:00:14.000Z",
-      "group": "bts",
-      "bucket": "bts"
-    },
-    {
-      "id": "WjfQqZSQUOo",
-      "title": "The Wildcard Club 'Click Flick' Official MV Teaser 1 | AmaLee, Dokibird, ironmouse, Rin Penrose",
-      "url": "https://www.youtube.com/watch?v=WjfQqZSQUOo",
-      "videoId": "WjfQqZSQUOo",
-      "channelName": "BANGTANTV",
-      "thumbnail": "https://img.youtube.com/vi/WjfQqZSQUOo/mqdefault.jpg",
-      "publishedAt": "2026-11-18T05:00:27.000Z",
       "group": "bts",
       "bucket": "bts"
     }
