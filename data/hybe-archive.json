@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-11T18:46:56.955Z",
+  "updatedAt": "2026-12-12T06:46:51.781Z",
   "bucket": "hybe",
   "articles": [
+    {
+      "id": "tomorrow-x-together-reminds-young-people-their-8216-voices-matter-8217-at-united",
+      "title": "TOMORROW X TOGETHER Reminds Young People Their &#8216;Voices Matter&#8217; at United Nations UNICEF&#160;Event",
+      "url": "https://www.billboard.com/music/music-news/txt-speech-united-nations-unicef-80th-anniversary-event-1236404158/",
+      "source": "Billboard",
+      "description": "The boy band is the organization's global partner for youth mental health.",
+      "summary": "TOMORROW X TOGETHER participated in a United Nations UNICEF event to emphasize the importance of young people's voices, leveraging their role as a global partner for youth mental health initiatives.",
+      "publishedAt": "2026-12-11T22:50:47.000Z",
+      "author": "",
+      "group": "txt"
+    },
     {
       "id": "the-25-best-k-pop-albums-of-2026-staff-160-picks",
       "title": "The 25 Best K-Pop Albums of 2026: Staff&#160;Picks",
@@ -5490,17 +5501,6 @@
       "publishedAt": "2026-03-13T16:25:31Z",
       "author": "Koreaboo",
       "group": "hybe"
-    },
-    {
-      "id": "watch-le-sserafim-announces-comeback-dates-with-teaser-for-new-full-length-album",
-      "title": "Watch: LE SSERAFIM Announces Comeback Dates With Teaser For New Full-Length Album And Pre-Release Single",
-      "url": "https://www.soompi.com/article/1832336wpp/watch-le-sserafim-announces-comeback-dates-with-teaser-for-new-full-length-album-and-pre-release-single",
-      "source": "Soompi",
-      "description": "Mark your calendars for LE SSERAFIM’s comeback! On April 13 at midnight KST, LE SSERAFIM officially announced their plans for their upcoming spring return with their new full-length album “PUREFLOW.” First, LE SSERAFIM will kick things off by pre-releasing their lead single “CELEBRATION,” the title track of their upcoming album, on April 24 at 1… Continue reading Watch: LE SSERAFIM Announces Comeback Dates With Teaser For New Full-Length Album And Pre-Release Single The post Watch: LE SSERAFIM A",
-      "summary": "LE SSERAFIM announced their comeback with a new full-length album titled \"PUREFLOW\" and will pre-release their lead single \"CELEBRATION\" on April 24.",
-      "publishedAt": "2026-04-12T15:16:22.000Z",
-      "author": "E Cha",
-      "group": "lesserafim"
     }
   ]
 }
