@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-15T06:46:46.054Z",
+  "updatedAt": "2026-12-15T18:47:09.728Z",
   "bucket": "hybe",
   "articles": [
+    {
+      "id": "enhypen-enters-billboard-hot-100-for-1st-time-with-8220-i-want-you-8221-",
+      "title": "ENHYPEN Enters Billboard Hot 100 For 1st Time With &#8220;I Want You&#8221;",
+      "url": "https://www.soompi.com/article/1897580wpp/enhypen-enters-billboard-hot-100-for-1st-time-with-i-want-you",
+      "source": "Soompi",
+      "description": "ENHYPEN has made their debut on Billboard’s Hot 100! On December 15 local time, Billboard announced that the group had scored their first-ever entry on the Hot 100, its weekly ranking of the most popular songs in the United States. “I Want You,” the title track of ENHYPEN&#8217;s new spinoff single &#8220;THE SIN : PARALLEL&#8230; Continue reading ENHYPEN Enters Billboard Hot 100 For 1st Time With &#8220;I Want You&#8221; The post ENHYPEN Enters Billboard Hot 100 For 1st Time With &#8220;I Want ",
+      "summary": "ENHYPEN achieved their first Billboard Hot 100 entry on December 15 with \"I Want You,\" the title track from their spinoff single \"THE SIN : PARALLEL.\" The song marks a significant milestone for the group on the U.S. music charts.",
+      "publishedAt": "2026-12-15T14:28:55.000Z",
+      "author": "",
+      "group": "enhypen"
+    },
     {
       "id": "2026-mbc-music-festival-announces-star-studded-lineup",
       "title": "2026 MBC Music Festival Announces Star-Studded Lineup",
@@ -5490,17 +5501,6 @@
       "publishedAt": "2026-04-14T16:32:45.000Z",
       "author": "E Cha",
       "group": "andteam"
-    },
-    {
-      "id": "bts-return-from-hiatus-with-new-album-arirang-and-world-tour",
-      "title": "BTS return from hiatus with new ‌album Arirang and world tour",
-      "url": "https://www.irishtimes.com/culture/music/2026/03/20/bts-return-from-hiatus-with-new-album-arirang-and-world-tour/",
-      "source": "The Irish Times",
-      "description": "The Kpop superstar boy band are marking the end of a more than three-year hiatus for military service",
-      "summary": "The Kpop superstar boy band are marking the end of a more than three-year hiatus for military service",
-      "publishedAt": "2026-03-20T12:54:19Z",
-      "author": "",
-      "group": "bts"
     }
   ]
 }
