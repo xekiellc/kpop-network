@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:46:40.806Z",
+  "updatedAt": "2026-12-20T18:47:20.980Z",
   "bucket": "kpop",
   "videos": [
     {
@@ -78,6 +78,94 @@
       "publishedAt": "2026-11-20T02:00:01.000Z",
       "group": "bts",
       "bucket": "bts"
+    },
+    {
+      "id": "uw4OYow_v7Y",
+      "title": "BLACKPINK 10th Anniversary MEET & GREET 🖤💗",
+      "url": "https://www.youtube.com/watch?v=uw4OYow_v7Y",
+      "videoId": "uw4OYow_v7Y",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/uw4OYow_v7Y/mqdefault.jpg",
+      "publishedAt": "2026-08-17T09:00:25.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "k--lCrP69hg",
+      "title": "BLACKPINK 10TH ANNIVERSARY",
+      "url": "https://www.youtube.com/watch?v=k--lCrP69hg",
+      "videoId": "k--lCrP69hg",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/k--lCrP69hg/mqdefault.jpg",
+      "publishedAt": "2026-08-08T02:59:56.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "w1ayRv8j5yk",
+      "title": "BLACKPINK - DEADLINE JACKET MAKING FILM",
+      "url": "https://www.youtube.com/watch?v=w1ayRv8j5yk",
+      "videoId": "w1ayRv8j5yk",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/w1ayRv8j5yk/mqdefault.jpg",
+      "publishedAt": "2026-03-13T10:00:03.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "0LLFprdOHqo",
+      "title": "BLACKPINK - 'GO' M/V Behind the Scenes",
+      "url": "https://www.youtube.com/watch?v=0LLFprdOHqo",
+      "videoId": "0LLFprdOHqo",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/0LLFprdOHqo/mqdefault.jpg",
+      "publishedAt": "2026-03-09T09:00:03.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "1EmQk31ImH0",
+      "title": "‘GO’ with LISA",
+      "url": "https://www.youtube.com/watch?v=1EmQk31ImH0",
+      "videoId": "1EmQk31ImH0",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/1EmQk31ImH0/mqdefault.jpg",
+      "publishedAt": "2026-03-09T08:30:01.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "7F-XXeRzNb8",
+      "title": "‘GO’ with ROSÉ",
+      "url": "https://www.youtube.com/watch?v=7F-XXeRzNb8",
+      "videoId": "7F-XXeRzNb8",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/7F-XXeRzNb8/mqdefault.jpg",
+      "publishedAt": "2026-03-09T08:00:06.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "_lK8YkoOYUI",
+      "title": "‘GO’ with JENNIE",
+      "url": "https://www.youtube.com/watch?v=_lK8YkoOYUI",
+      "videoId": "_lK8YkoOYUI",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/_lK8YkoOYUI/mqdefault.jpg",
+      "publishedAt": "2026-03-05T08:30:01.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
+    },
+    {
+      "id": "v33fDKrzbhg",
+      "title": "‘GO’ with JISOO",
+      "url": "https://www.youtube.com/watch?v=v33fDKrzbhg",
+      "videoId": "v33fDKrzbhg",
+      "channelName": "BLACKPINK",
+      "thumbnail": "https://img.youtube.com/vi/v33fDKrzbhg/mqdefault.jpg",
+      "publishedAt": "2026-03-05T08:01:02.000Z",
+      "group": "blackpink",
+      "bucket": "kpop"
     }
   ]
 }
