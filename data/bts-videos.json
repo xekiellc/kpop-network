@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-24T18:47:03.635Z",
+  "updatedAt": "2026-12-25T18:47:01.421Z",
   "bucket": "bts",
   "videos": [
+    {
+      "id": "_rqcj8sWl0s",
+      "title": "호시 (HOSHI) 'TTEOKBOKKI' Special Film",
+      "url": "https://www.youtube.com/watch?v=_rqcj8sWl0s",
+      "videoId": "_rqcj8sWl0s",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/_rqcj8sWl0s/mqdefault.jpg",
+      "publishedAt": "2026-12-25T09:04:12.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
     {
       "id": "yG5yerBT-l0",
       "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
@@ -43,28 +54,6 @@
       "channelName": "BANGTANTV",
       "thumbnail": "https://img.youtube.com/vi/T_wGArLELD0/mqdefault.jpg",
       "publishedAt": "2026-11-30T03:00:02.000Z",
-      "group": "bts",
-      "bucket": "bts"
-    },
-    {
-      "id": "7DEfcJ1kzGg",
-      "title": "[2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS",
-      "url": "https://www.youtube.com/watch?v=7DEfcJ1kzGg",
-      "videoId": "7DEfcJ1kzGg",
-      "channelName": "BANGTANTV",
-      "thumbnail": "https://img.youtube.com/vi/7DEfcJ1kzGg/mqdefault.jpg",
-      "publishedAt": "2026-11-24T03:00:35.000Z",
-      "group": "bts",
-      "bucket": "bts"
-    },
-    {
-      "id": "j_Z3_4aFQxQ",
-      "title": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
-      "url": "https://www.youtube.com/watch?v=j_Z3_4aFQxQ",
-      "videoId": "j_Z3_4aFQxQ",
-      "channelName": "BANGTANTV",
-      "thumbnail": "https://img.youtube.com/vi/j_Z3_4aFQxQ/mqdefault.jpg",
-      "publishedAt": "2026-11-20T14:00:02.000Z",
       "group": "bts",
       "bucket": "bts"
     }

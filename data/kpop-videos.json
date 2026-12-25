@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-25T06:46:45.630Z",
+  "updatedAt": "2026-12-25T18:47:01.421Z",
   "bucket": "kpop",
   "videos": [
+    {
+      "id": "_rqcj8sWl0s",
+      "title": "호시 (HOSHI) 'TTEOKBOKKI' Special Film",
+      "url": "https://www.youtube.com/watch?v=_rqcj8sWl0s",
+      "videoId": "_rqcj8sWl0s",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/_rqcj8sWl0s/mqdefault.jpg",
+      "publishedAt": "2026-12-25T09:04:12.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "yG5yerBT-l0",
+      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+      "url": "https://www.youtube.com/watch?v=yG5yerBT-l0",
+      "videoId": "yG5yerBT-l0",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/yG5yerBT-l0/mqdefault.jpg",
+      "publishedAt": "2026-12-22T13:00:21.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "Axr-vHG3JtY",
+      "title": "민규 (MINGYU) '헬렐레 (Helelleh)' Official MV",
+      "url": "https://www.youtube.com/watch?v=Axr-vHG3JtY",
+      "videoId": "Axr-vHG3JtY",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/Axr-vHG3JtY/mqdefault.jpg",
+      "publishedAt": "2026-12-10T09:05:55.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "fCdz1ffgzWw",
+      "title": "LE SSERAFIM (르세라핌) 'Made My Night (Holiday Remix)' Official Visualizer",
+      "url": "https://www.youtube.com/watch?v=fCdz1ffgzWw",
+      "videoId": "fCdz1ffgzWw",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/fCdz1ffgzWw/mqdefault.jpg",
+      "publishedAt": "2026-12-04T05:00:01.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
+    {
+      "id": "T_wGArLELD0",
+      "title": "TXT (투모로우바이투게더) ‘Sweet Dreams’ Official MV",
+      "url": "https://www.youtube.com/watch?v=T_wGArLELD0",
+      "videoId": "T_wGArLELD0",
+      "channelName": "BANGTANTV",
+      "thumbnail": "https://img.youtube.com/vi/T_wGArLELD0/mqdefault.jpg",
+      "publishedAt": "2026-11-30T03:00:02.000Z",
+      "group": "bts",
+      "bucket": "bts"
+    },
     {
       "id": "uw4OYow_v7Y",
       "title": "BLACKPINK 10th Anniversary MEET & GREET 🖤💗",
